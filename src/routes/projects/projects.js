@@ -1,5 +1,8 @@
 /** @import {$highlight} from "$lib/static-highlight" */
 
+import pgimg_thumbnail from "$lib/assets/thumbnails/pgimg.webp";
+import televideo_thumbnail from "$lib/assets/thumbnails/televideo.webp";
+
 export const projects = [
     {
         name: "RSFormat",
@@ -11,12 +14,15 @@ export const projects = [
         `,
         category: "Library",
         language: "Javascript",
-        snippet: $highlight('javascript', `let n = 15,
+        snippet: $highlight(
+            "javascript",
+            `let n = 15,
 s = rs\`\${n} in hex: \${n}:#X\`;
 // s == "15 in hex: 0xF"
 
 println(rs\`\${'a'}:>7\`);
-// prints "      a"`),
+// prints "      a"`,
+        ),
     },
     {
         name: "Web Televideo",
@@ -27,7 +33,7 @@ println(rs\`\${'a'}:>7\`);
         `,
         category: "Web",
         language: "HTML",
-        thumbnail: "thumbnails/televideo.png",
+        thumbnail: televideo_thumbnail,
         href: "/projects/web/televideo",
     },
     {
@@ -41,12 +47,15 @@ println(rs\`\${'a'}:>7\`);
         `,
         category: "Library",
         language: "HTML",
-        snippet: $highlight('html', `<template _="greeting" name>
+        snippet: $highlight(
+            "html",
+            `<template _="greeting" name>
     <p>Hello, {name}!</p>
 </template>
 
 <greeting name="World"></greeting>
-<!-- <p>Hello, World!</p> -->`),
+<!-- <p>Hello, World!</p> -->`,
+        ),
     },
     {
         name: "PGImg",
@@ -58,7 +67,7 @@ println(rs\`\${'a'}:>7\`);
         despite the fact that i'm not very artsy.`,
         category: "Web",
         language: "HTML",
-        thumbnail: "thumbnails/pgimg.png",
+        thumbnail: pgimg_thumbnail,
         href: "/projects/web/pgimg",
     },
     {
@@ -68,7 +77,9 @@ println(rs\`\${'a'}:>7\`);
         Type-safe implementation of extremely lightweight option and result types for Typescript and Javascript.`,
         category: "Library",
         language: "Javascript",
-        snippet: $highlight('javascript', `function divide(a,b) {
+        snippet: $highlight(
+            "javascript",
+            `function divide(a,b) {
     if (b == 0) return None;
     return Some(a / b);
 }
@@ -77,7 +88,8 @@ let x = divide(1, 2);
 console.log(x.match(
     n => n.toString(),
     () => "Division by 0"
-));`),
+));`,
+        ),
     },
     {
         name: "unique-enum",
@@ -89,12 +101,15 @@ console.log(x.match(
         `,
         category: "Library",
         language: "Javascript",
-        snippet: $highlight('javascript', `const Direction = Enum(
+        snippet: $highlight(
+            "javascript",
+            `const Direction = Enum(
     'North',
     'East',
     'South',
     'West'
-);`),
+);`,
+        ),
     },
     {
         name: "cpk",

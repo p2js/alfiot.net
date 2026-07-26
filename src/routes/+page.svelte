@@ -1,10 +1,15 @@
+<script>
+    import webp from "$lib/assets/alfio.webp";
+</script>
+
 {#snippet link(href, content)}
     <a {href} target="_blank" rel="noreferrer">{content}</a>
 {/snippet}
 
 <h1>About me</h1>
 <main id="main-content">
-    <p style="padding-bottom: 1em;">My name is Alfio. Nice to meet you!</p>
+    <img src={webp} alt="Alfio" height="153" />
+    <p>My name is Alfio. Nice to meet you!</p>
     <p>
         I'm studying Computer Science and Pure Mathematics at the
         {@render link("https://st-andrews.ac.uk", "University of St Andrews")}
@@ -17,27 +22,28 @@
     <p>A few things I find interesting:</p>
     <ul>
         <li>
-            <b>The web and its technologies:</b> The web is incredible, and programming
-            with web technologies has been my favourite part of the hobby since I
-            started. Making good web apps is hard and subject to a fairly unique
-            set of constraints. This has resulted in tons of captivating conversations,
-            philosophies and developments.
+            <b>The web and its technologies</b>: The web is incredible, and
+            programming with web technologies has been my favourite part of the
+            hobby since I started. Making good web apps is hard and subject to a
+            fairly unique set of constraints. This has resulted in tons of
+            captivating conversations, philosophies and developments.
         </li>
         <li>
-            <b>Programming languages and compilers:</b>
-            I have a lot of fun exploring code optimization and rewriting, and the
-            implications of design decisions in different programming languages;
-            I also love writing my own parsers and compilers.
+            <b>Programming languages and compilers</b>: I have a lot of fun
+            exploring code optimization and rewriting, and the implications of
+            design decisions in different programming languages; I also love
+            writing my own parsers and compilers.
         </li>
         <li>
-            <b>Cars and Racing:</b> I've been an avid automotive enthusiast my whole
-            life. I especially like small cars, weird cars and weird small cars.
-            I also enjoy watching endurance racing when I can find the time for it.
+            <b>Cars and Racing</b>: I've been an avid automotive enthusiast my
+            whole life. I especially like weird cars, small cars and weird small
+            cars. I also enjoy watching endurance racing when I can find the
+            time for it.
         </li>
         <li>
-            <b>Music:</b> I really enjoy listening to and analyzing music, most of
-            all music that is sonically or lyrically experimental. My favourite genres
-            are ambient, jazz and hip hop.
+            <b>Music</b>: I really enjoy listening to and analyzing music, most
+            of all music that is sonically or lyrically experimental. My
+            favourite genres are ambient, jazz and hip hop.
         </li>
         <li>
             <b>Urbanism and City Design:</b> While I am by no means an expert, I
@@ -57,21 +63,13 @@
 </main>
 
 <style>
+    h1 {
+        margin-bottom: 0.25em;
+    }
     ul {
         padding-left: 1em;
     }
     li {
         margin-bottom: 0.5em;
     }
-
-    /* button {
-        color: #333;
-        margin: 0;
-        padding: 0;
-        border: none;
-        font-size: 1em;
-        font-family: Helvetica;
-        background: none;
-        cursor: help;
-    } */
 </style>
