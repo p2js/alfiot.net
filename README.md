@@ -9,3 +9,5 @@ Should you want to go digging around the source code for inspiration for your ow
 - A mdsvex-based multi-route blog
 - Build-time highlighting of code snippets using shiki and a custom vite plugin
 - Components for a [carbon.now.sh](https://carbon.now.sh)-inspired code snippet component, proper figures and some blog layouts
+
+Some things that I'd still like to implement are a RSS feed for my posts and some kind of easter egg dark/retro theme akin to the "enlightened" mode on my old website.
