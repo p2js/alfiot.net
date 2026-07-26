@@ -53,6 +53,7 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
         column-gap: 2em;
+        row-gap: 1em;
     }
 
     @media only screen and (max-width: 800px) {
@@ -60,7 +61,9 @@
             display: none;
         }
         main {
+            margin-top: -0.5em;
             grid-template-columns: 1fr;
+            row-gap: 0.25em;
         }
         .filter-label {
             display: block;
